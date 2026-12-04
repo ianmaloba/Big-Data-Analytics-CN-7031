@@ -8,7 +8,7 @@ Using the **UNSW-NB15 dataset (~2.5M network flows)**, the system analyzes netwo
 ## Full Technical Walkthrough
 
 This repository only contains the code and results. A full explanation of the methodology, analysis process, Hive queries, and ML results is available in the blog post:
-https://ianmaloba.com/blogs/article/building-a-network-intrusion-detection-system-with-big-data-apache-hive-and-pyspark-on-unsw-nb15/
+https://ianmaloba.dev/blogs/article/building-a-network-intrusion-detection-system-with-big-data-apache-hive-and-pyspark-on-unsw-nb15/
 
 ## Example Model Output
 
